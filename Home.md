@@ -1,6 +1,6 @@
 Welcome to the 21-Questions wiki!
 
-# ## ### **_YOU WILL SUFFER_**
+### **_YOU WILL SUFFER_**
 
 * YOU
 * WONT
